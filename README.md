@@ -48,21 +48,34 @@ The system uses 11 features:
 - Random Forest
 - Logistic Regression
 
+
 ## Dataset
 
-The dataset is synthetically generated using 10 scenarios with different random seeds.
+The dataset used in this project consists of synthetically generated CAN bus traffic representing three classes: normal, replay, and masquerade.
 
-- 7 scenarios for training
-- 1 scenario for validation
-- 2 scenarios for testing
+### Dataset Generation and Split
 
-The held-out test dataset contains 109,800 records.
+The dataset was generated using 10 scenarios with different random seeds:
 
-**Class labels:**
-- `0` – Normal
-- `1` – Replay
-- `2` – Masquerade
+- **7 scenarios** for training
+- **1 scenario** for validation
+- **2 scenarios** for testing
 
+The held-out test dataset contains **109,800 records**.
+
+### Class Labels
+
+| Label | Class |
+|---|---|
+| `0` | Normal |
+| `1` | Replay |
+| `2` | Masquerade |
+
+### Dataset Download
+
+[Download CAN IDS Dataset – Dropbox](https://www.dropbox.com/scl/fo/8kll7yvbgogkp0vahowvm/ADhDIC8LRFL8wHUexib3C3w?rlkey=8cp7scxgw25yt4wp8v2c2v8mp&st=rplc74rm&e=2&dl=0)
+
+The dataset is provided for research and experimental purposes.
 ## Experimental Results
 
 | Model | Accuracy | Macro F1 |
