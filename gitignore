@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Model files (uncomment if you do not intend to version trained models)
+# *.pkl
+# *.joblib
+# *.h5
+# *.pt
+# *.pth
+
+# Generated datasets (adjust paths to your project)
+data/generated/
+datasets/generated/
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
+*.egg-info/

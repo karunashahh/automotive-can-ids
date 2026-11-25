@@ -1,0 +1,17 @@
+# Core data processing
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+
+# Data visualization
+matplotlib
+
+# Jupyter environment
+jupyter
+notebook
+ipykernel
+
+# Model persistence
+joblib
