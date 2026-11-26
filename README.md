@@ -1,4 +1,4 @@
-# Lightweight Machine Learning-Based Intrusion Detection System for Automotive CAN Bus Networks
+# Machine Learning-Based Intrusion Detection System for Automotive CAN Bus Networks
 
 
 ## Overview
